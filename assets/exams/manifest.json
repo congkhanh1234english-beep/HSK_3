@@ -1,0 +1,103 @@
+{
+  "version": "2.4",
+  "exams": [
+    {
+      "code": "H31001",
+      "pdf": "assets/exams/H31001.pdf",
+      "audio": "assets/exams/H31001.mp3",
+      "pages": 22,
+      "duration": "36:18"
+    },
+    {
+      "code": "H31002",
+      "pdf": "assets/exams/H31002.pdf",
+      "audio": "assets/exams/H31002.mp3",
+      "pages": 22,
+      "duration": "36:19"
+    },
+    {
+      "code": "H31003",
+      "pdf": "assets/exams/H31003.pdf",
+      "audio": "assets/exams/H31003.mp3",
+      "pages": 22,
+      "duration": "36:08"
+    },
+    {
+      "code": "H31004",
+      "pdf": "assets/exams/H31004.pdf",
+      "audio": "assets/exams/H31004.mp3",
+      "pages": 30,
+      "duration": "36:27"
+    },
+    {
+      "code": "H31005",
+      "pdf": "assets/exams/H31005.pdf",
+      "audio": "assets/exams/H31005.mp3",
+      "pages": 30,
+      "duration": "36:14"
+    },
+    {
+      "code": "H31006",
+      "pdf": "assets/exams/H31006.pdf",
+      "audio": "assets/exams/H31006.mp3",
+      "pages": 22,
+      "duration": "35:55"
+    },
+    {
+      "code": "H31007",
+      "pdf": "assets/exams/H31007.pdf",
+      "audio": "assets/exams/H31007.mp3",
+      "pages": 22,
+      "duration": "36:09"
+    },
+    {
+      "code": "H31008",
+      "pdf": "assets/exams/H31008.pdf",
+      "audio": "assets/exams/H31008.mp3",
+      "pages": 22,
+      "duration": "36:13"
+    },
+    {
+      "code": "H31327",
+      "pdf": "assets/exams/H31327.pdf",
+      "audio": "assets/exams/H31327.mp3",
+      "pages": 16,
+      "duration": "35:50"
+    },
+    {
+      "code": "H31328",
+      "pdf": "assets/exams/H31328.pdf",
+      "audio": "assets/exams/H31328.mp3",
+      "pages": 16,
+      "duration": "35:16"
+    },
+    {
+      "code": "H31329",
+      "pdf": "assets/exams/H31329.pdf",
+      "audio": "assets/exams/H31329.mp3",
+      "pages": 16,
+      "duration": "35:34"
+    },
+    {
+      "code": "H31330",
+      "pdf": "assets/exams/H31330.pdf",
+      "audio": "assets/exams/H31330.mp3",
+      "pages": 16,
+      "duration": "35:34"
+    },
+    {
+      "code": "H31332",
+      "pdf": "assets/exams/H31332.pdf",
+      "audio": "assets/exams/H31332.mp3",
+      "pages": 16,
+      "duration": "36:07"
+    },
+    {
+      "code": "H31333",
+      "pdf": "assets/exams/H31333.pdf",
+      "audio": "assets/exams/H31333.mp3",
+      "pages": 22,
+      "duration": "34:56"
+    }
+  ]
+}
